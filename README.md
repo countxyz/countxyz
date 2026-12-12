@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-My name is Efren and I'm a software engineer who's worked mostly with Rails for the last 13 years.
+My name is Efren. I've been writing software for over a decade, mostly Rails apps, from small startups to large production systems. I care about shipping reliable software and leaving codebases better than I found them. When I'm not coding, you'll find me out running.
 
 ## My Tech Stack
 > These are some of the major technologies that I use or have worked with in the past:
