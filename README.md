@@ -40,12 +40,6 @@ My name is Efren and I'm a software engineer who's worked mostly with Rails for 
 </table>
 <br>
 
-## Stats
-
-![GitHub Stats](./img/profile/stats.svg)
-
-![Top Languages](./img/profile/top-langs.svg)
-
 <!--
 **countxyz/countxyz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
