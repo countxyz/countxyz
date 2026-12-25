@@ -39,3 +39,8 @@ My name is Efren. I've been writing software for over a decade, mostly Rails app
   </tr>
 </table>
 <br>
+
+## Get in Touch ☕
+
+- Email: [efren.aguirre.dev@gmail.com](mailto:efren.aguirre.dev@gmail.com)
+- LinkedIn: [linkedin.com/in/efren-aguirre](https://www.linkedin.com/in/efren-aguirre)
